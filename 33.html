@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mana spēle</title>
+<title>Dinazauru mednieki</title>
 <style>
 /* Pamata izkārtojums — šīs rindas nemaini */
 body { font-family: Arial, sans-serif; max-width: 680px; margin: 24px auto; padding: 16px; line-height: 1.6; background-color: #f8fafc; color: #1e293b; }
@@ -33,12 +33,13 @@ function parbaudit() {
   let zina = "";
 
   // === 2. un 3. UZDEVUMS — MAINI ŠEIT: punktu pārbaude ar if / else if / else ===
-  if (punkti >= 10) {
+  if (punkti < 0) {
+    zina = "Kļūda: punkti nevar būt negatīvi!";
+  } else if (punkti >= 10) {
     zina = "Uzvara!";
   } else {
     zina = "Turpini spēli!";
   }
-
   // === GATAVĀ DAĻA — parāda izvēlēto ziņu lapā (nemaini) ===
   document.getElementById("atbilde").textContent = zina;
 }
